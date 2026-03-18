@@ -1,0 +1,930 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:2:1-42:12
+INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:2:1-42:12
+INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:2:1-42:12
+INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:2:1-42:12
+MERGED from [androidx.databinding:viewbinding:8.6.0] C:\Users\ELCOT\.gradle\caches\transforms-4\058e94bf3c9b85293411cb72370a4ecb\transformed\viewbinding-8.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ELCOT\.gradle\caches\transforms-4\43f877a8b6bffab564ba1906e3fa96c9\transformed\material-1.10.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ELCOT\.gradle\caches\transforms-4\95a3e0be09a6bcbd509767ceec3e906f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\550e4e3fece2146c8c4906c580cba88c\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:17:1-75:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:17:1-52:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\292290a9330dad22a0d27a165ce1ee0f\transformed\googleid-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\f69fa26af9016d71d2ad731e32d67805\transformed\credentials-1.6.0-beta01\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.biometric:biometric:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ece903832d832333adc18ac66d33cb93\transformed\biometric-1.1.0\AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\455eec8655f43bd565649e907b786735\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b611203c4df7242846169f1245caef24\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.razorpay:checkout:1.6.40] C:\Users\ELCOT\.gradle\caches\transforms-4\6bfdeca7a3d8dbebd2ed4f3396d2a7be\transformed\checkout-1.6.40\AndroidManifest.xml:2:1-7:12
+MERGED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:2:1-71:12
+MERGED from [com.google.android.gms:play-services-wallet:18.1.3] C:\Users\ELCOT\.gradle\caches\transforms-4\ef2e0b6fd3f5eace7ed0086c46a91d46\transformed\play-services-wallet-18.1.3\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:17:1-38:12
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\3d5d47d0198d51fddcabd2053711725f\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\708c9c46044755d1ee56a5b0c1ce94f4\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:17:1-46:12
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:17:1-39:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e468d5e6591b10766681962af1e78207\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cf958104e123277dc877e530f53915d4\transformed\integrity-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\58f617500104aadfd82117db3229033f\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\66b2963e9b11f64ae088149b24b40a3f\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\932163ac23c9f709f2feebf832e9c885\transformed\play-services-fido-21.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\7393497e5f9f8f50e2e84cd8d4435792\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\fb87e547dc8ace22324f2c81457cc2ea\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\04ed9fa03a3dae21408fcc82face3194\transformed\datastore-preferences-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\4b869d7c836bd7e75aad9ff0942a6cc5\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\24d5fa51c409611492de9f6d6e6e56d4\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ea0d8af317d846f37cbf85c9e7c57f6c\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6717c026cdbad1be25a708fec7e60b5b\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\1c7bf13bc91663360d4bb6fa28fdb0eb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\728658f652275ed9494b93722bbd9c23\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c10a8f24683d8cf94ff4ed2665017c55\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ce8a81cb734bd16f1e561b4b44371de8\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\05d04d8051d28529c2666b001156285b\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c71c8ffb555a9ca7d3cb9feeaa15a7d6\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\341b36b46db1f70c8a20d2522e0eea24\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\a057a4b05aeb5870c98737d9b712a73b\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ec9ee487432b4c1144306ea9699c94ff\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\aaa6e3d87b419faa950e45539fb8355c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\f835afb4b9af90dd23ced0c36c4348ed\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b9f009e9ebc3b7570404dfa4fe189cb6\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8817457c491e7dd503fefc6aa3220e95\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-identity:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd528492516e761d64abe93b221e841c\transformed\play-services-identity-17.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e133ed06ef363692ea9e435741a8606c\transformed\play-services-auth-blockstore-16.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-identity-credentials:16.0.0-alpha08] C:\Users\ELCOT\.gradle\caches\transforms-4\a09bb780aadbdbbbfc0516604cc7c8da\transformed\play-services-identity-credentials-16.0.0-alpha08\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\e9d669144ed63ad155a11cf1e11fb4c7\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\54a4fd57e7ab90c3f2c09f7a1839f3b8\transformed\loader-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\053eea93f4183a2098204e7ad61b160d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\6d4d3279db4549a5333912b4b00405d1\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\493386867385cfcd0ab31fe6768cf64b\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\ffc445202689968327b17c400bbacaf1\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ELCOT\.gradle\caches\transforms-4\e630f1c18be9fa6d36bbf239e46e53a2\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\de3f01dbd86f523a907ce951c5d50f30\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:15:1-19:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd437bd04d76825d41b6ab22fd081425\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\864f40231bc07e9b08b4fcb27f8f89e1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0344185cebc2e0b71a666965d6997ddf\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e816b9b00e806a09559d3704eff9e582\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.7] C:\Users\ELCOT\.gradle\caches\transforms-4\adbfb4fc6543d151269b38493b59ce0b\transformed\fragment-1.5.7\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\ELCOT\.gradle\caches\transforms-4\37a3a31b18e9c5bf85157d0b8c05e06f\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\f1a43615c6033b59e7c2b5e309b4b2fc\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3a284032a63a933d0389ebaf66415622\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\11cfe74a78c076239bde52f1e07d27aa\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\149ce8a17c51c47a1f2fac32d439f803\transformed\firebase-components-19.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\295106305d5f5459dc43a9dcabaa157a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e1d862030b8421e6c1ce171bce9ecf9a\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0e595f73e8fb97476dd0251103a66fdc\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\1fe7b294112c5a59df4c7bdf2389da5a\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\8dc1bacd2057d141c8fdbc12055aa3c0\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8667f0a66de6e048df736a4b1b5a4d12\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\8ca6cb930374cb05bbf72d95f890f336\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\ELCOT\.gradle\caches\transforms-4\593cdb3b65324227da3865fcd5751afc\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:2:1-30:12
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:5:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
+MERGED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:8:5-67
+MERGED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:7:5-67
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:5:22-64
+application
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:7:5-40:19
+INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:7:5-40:19
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ELCOT\.gradle\caches\transforms-4\43f877a8b6bffab564ba1906e3fa96c9\transformed\material-1.10.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ELCOT\.gradle\caches\transforms-4\43f877a8b6bffab564ba1906e3fa96c9\transformed\material-1.10.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ELCOT\.gradle\caches\transforms-4\95a3e0be09a6bcbd509767ceec3e906f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ELCOT\.gradle\caches\transforms-4\95a3e0be09a6bcbd509767ceec3e906f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:23:5-50:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:23:5-50:19
+MERGED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:41:5-69:19
+MERGED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:41:5-69:19
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:30:5-36:19
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:30:5-36:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:25:5-36:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:25:5-36:19
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\708c9c46044755d1ee56a5b0c1ce94f4\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\708c9c46044755d1ee56a5b0c1ce94f4\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:29:5-37:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:29:5-37:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e468d5e6591b10766681962af1e78207\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e468d5e6591b10766681962af1e78207\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cf958104e123277dc877e530f53915d4\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cf958104e123277dc877e530f53915d4\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\58f617500104aadfd82117db3229033f\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\58f617500104aadfd82117db3229033f\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\66b2963e9b11f64ae088149b24b40a3f\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\66b2963e9b11f64ae088149b24b40a3f\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\932163ac23c9f709f2feebf832e9c885\transformed\play-services-fido-21.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\932163ac23c9f709f2feebf832e9c885\transformed\play-services-fido-21.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\aaa6e3d87b419faa950e45539fb8355c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\aaa6e3d87b419faa950e45539fb8355c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-identity:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd528492516e761d64abe93b221e841c\transformed\play-services-identity-17.0.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-identity:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd528492516e761d64abe93b221e841c\transformed\play-services-identity-17.0.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e133ed06ef363692ea9e435741a8606c\transformed\play-services-auth-blockstore-16.4.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e133ed06ef363692ea9e435741a8606c\transformed\play-services-auth-blockstore-16.4.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd437bd04d76825d41b6ab22fd081425\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd437bd04d76825d41b6ab22fd081425\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\864f40231bc07e9b08b4fcb27f8f89e1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\864f40231bc07e9b08b4fcb27f8f89e1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0344185cebc2e0b71a666965d6997ddf\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0344185cebc2e0b71a666965d6997ddf\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e816b9b00e806a09559d3704eff9e582\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e816b9b00e806a09559d3704eff9e582\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\295106305d5f5459dc43a9dcabaa157a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\295106305d5f5459dc43a9dcabaa157a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8667f0a66de6e048df736a4b1b5a4d12\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8667f0a66de6e048df736a4b1b5a4d12\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:12:5-28:19
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:12:5-28:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:12:9-41
+	android:fullBackupContent
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:10:9-54
+	android:roundIcon
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:13:9-54
+	tools:targetApi
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:16:9-29
+	android:icon
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:11:9-43
+	android:allowBackup
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:15:9-44
+	android:dataExtractionRules
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:9:9-65
+activity#com.example.trust_track.LoginScreen
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:19:9-28:20
+	android:exported
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:21:13-36
+	android:name
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:20:13-40
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:24:17-68
+	android:name
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:25:17-76
+	android:name
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:25:27-74
+activity#com.example.trust_track.RegisterScreen
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:31:9-33:40
+	android:exported
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:33:13-37
+	android:name
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:32:13-43
+activity#com.example.trust_track.MainActivity
+ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml:37:13-41
+uses-sdk
+INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.6.0] C:\Users\ELCOT\.gradle\caches\transforms-4\058e94bf3c9b85293411cb72370a4ecb\transformed\viewbinding-8.6.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.6.0] C:\Users\ELCOT\.gradle\caches\transforms-4\058e94bf3c9b85293411cb72370a4ecb\transformed\viewbinding-8.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ELCOT\.gradle\caches\transforms-4\43f877a8b6bffab564ba1906e3fa96c9\transformed\material-1.10.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ELCOT\.gradle\caches\transforms-4\43f877a8b6bffab564ba1906e3fa96c9\transformed\material-1.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ELCOT\.gradle\caches\transforms-4\95a3e0be09a6bcbd509767ceec3e906f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ELCOT\.gradle\caches\transforms-4\95a3e0be09a6bcbd509767ceec3e906f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\550e4e3fece2146c8c4906c580cba88c\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\550e4e3fece2146c8c4906c580cba88c\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:21:5-23:151
+MERGED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\292290a9330dad22a0d27a165ce1ee0f\transformed\googleid-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\292290a9330dad22a0d27a165ce1ee0f\transformed\googleid-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\f69fa26af9016d71d2ad731e32d67805\transformed\credentials-1.6.0-beta01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\f69fa26af9016d71d2ad731e32d67805\transformed\credentials-1.6.0-beta01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.biometric:biometric:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ece903832d832333adc18ac66d33cb93\transformed\biometric-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.biometric:biometric:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ece903832d832333adc18ac66d33cb93\transformed\biometric-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\455eec8655f43bd565649e907b786735\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\455eec8655f43bd565649e907b786735\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b611203c4df7242846169f1245caef24\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b611203c4df7242846169f1245caef24\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.razorpay:checkout:1.6.40] C:\Users\ELCOT\.gradle\caches\transforms-4\6bfdeca7a3d8dbebd2ed4f3396d2a7be\transformed\checkout-1.6.40\AndroidManifest.xml:5:5-44
+MERGED from [com.razorpay:checkout:1.6.40] C:\Users\ELCOT\.gradle\caches\transforms-4\6bfdeca7a3d8dbebd2ed4f3396d2a7be\transformed\checkout-1.6.40\AndroidManifest.xml:5:5-44
+MERGED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:6:5-44
+MERGED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-wallet:18.1.3] C:\Users\ELCOT\.gradle\caches\transforms-4\ef2e0b6fd3f5eace7ed0086c46a91d46\transformed\play-services-wallet-18.1.3\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-wallet:18.1.3] C:\Users\ELCOT\.gradle\caches\transforms-4\ef2e0b6fd3f5eace7ed0086c46a91d46\transformed\play-services-wallet-18.1.3\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\3d5d47d0198d51fddcabd2053711725f\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\3d5d47d0198d51fddcabd2053711725f\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\708c9c46044755d1ee56a5b0c1ce94f4\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\708c9c46044755d1ee56a5b0c1ce94f4\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e468d5e6591b10766681962af1e78207\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e468d5e6591b10766681962af1e78207\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cf958104e123277dc877e530f53915d4\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cf958104e123277dc877e530f53915d4\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\58f617500104aadfd82117db3229033f\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\58f617500104aadfd82117db3229033f\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\66b2963e9b11f64ae088149b24b40a3f\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\66b2963e9b11f64ae088149b24b40a3f\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\932163ac23c9f709f2feebf832e9c885\transformed\play-services-fido-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\932163ac23c9f709f2feebf832e9c885\transformed\play-services-fido-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\7393497e5f9f8f50e2e84cd8d4435792\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\7393497e5f9f8f50e2e84cd8d4435792\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\fb87e547dc8ace22324f2c81457cc2ea\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\fb87e547dc8ace22324f2c81457cc2ea\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\04ed9fa03a3dae21408fcc82face3194\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\04ed9fa03a3dae21408fcc82face3194\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\4b869d7c836bd7e75aad9ff0942a6cc5\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\4b869d7c836bd7e75aad9ff0942a6cc5\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\24d5fa51c409611492de9f6d6e6e56d4\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\ELCOT\.gradle\caches\transforms-4\24d5fa51c409611492de9f6d6e6e56d4\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ea0d8af317d846f37cbf85c9e7c57f6c\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ea0d8af317d846f37cbf85c9e7c57f6c\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6717c026cdbad1be25a708fec7e60b5b\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6717c026cdbad1be25a708fec7e60b5b\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\1c7bf13bc91663360d4bb6fa28fdb0eb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\1c7bf13bc91663360d4bb6fa28fdb0eb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\728658f652275ed9494b93722bbd9c23\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\728658f652275ed9494b93722bbd9c23\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c10a8f24683d8cf94ff4ed2665017c55\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c10a8f24683d8cf94ff4ed2665017c55\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ce8a81cb734bd16f1e561b4b44371de8\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ce8a81cb734bd16f1e561b4b44371de8\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\05d04d8051d28529c2666b001156285b\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\05d04d8051d28529c2666b001156285b\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c71c8ffb555a9ca7d3cb9feeaa15a7d6\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c71c8ffb555a9ca7d3cb9feeaa15a7d6\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\341b36b46db1f70c8a20d2522e0eea24\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\341b36b46db1f70c8a20d2522e0eea24\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\a057a4b05aeb5870c98737d9b712a73b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\a057a4b05aeb5870c98737d9b712a73b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ec9ee487432b4c1144306ea9699c94ff\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ec9ee487432b4c1144306ea9699c94ff\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\aaa6e3d87b419faa950e45539fb8355c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\ELCOT\.gradle\caches\transforms-4\aaa6e3d87b419faa950e45539fb8355c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\f835afb4b9af90dd23ced0c36c4348ed\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\f835afb4b9af90dd23ced0c36c4348ed\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b9f009e9ebc3b7570404dfa4fe189cb6\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b9f009e9ebc3b7570404dfa4fe189cb6\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8817457c491e7dd503fefc6aa3220e95\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8817457c491e7dd503fefc6aa3220e95\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-identity:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd528492516e761d64abe93b221e841c\transformed\play-services-identity-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-identity:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd528492516e761d64abe93b221e841c\transformed\play-services-identity-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e133ed06ef363692ea9e435741a8606c\transformed\play-services-auth-blockstore-16.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-blockstore:16.4.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e133ed06ef363692ea9e435741a8606c\transformed\play-services-auth-blockstore-16.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-identity-credentials:16.0.0-alpha08] C:\Users\ELCOT\.gradle\caches\transforms-4\a09bb780aadbdbbbfc0516604cc7c8da\transformed\play-services-identity-credentials-16.0.0-alpha08\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-identity-credentials:16.0.0-alpha08] C:\Users\ELCOT\.gradle\caches\transforms-4\a09bb780aadbdbbbfc0516604cc7c8da\transformed\play-services-identity-credentials-16.0.0-alpha08\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\e9d669144ed63ad155a11cf1e11fb4c7\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\e9d669144ed63ad155a11cf1e11fb4c7\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.loader:loader:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\54a4fd57e7ab90c3f2c09f7a1839f3b8\transformed\loader-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\54a4fd57e7ab90c3f2c09f7a1839f3b8\transformed\loader-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\053eea93f4183a2098204e7ad61b160d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\053eea93f4183a2098204e7ad61b160d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\6d4d3279db4549a5333912b4b00405d1\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\6d4d3279db4549a5333912b4b00405d1\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\493386867385cfcd0ab31fe6768cf64b\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\493386867385cfcd0ab31fe6768cf64b\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\ffc445202689968327b17c400bbacaf1\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\ffc445202689968327b17c400bbacaf1\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ELCOT\.gradle\caches\transforms-4\e630f1c18be9fa6d36bbf239e46e53a2\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ELCOT\.gradle\caches\transforms-4\e630f1c18be9fa6d36bbf239e46e53a2\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\de3f01dbd86f523a907ce951c5d50f30\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\de3f01dbd86f523a907ce951c5d50f30\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd437bd04d76825d41b6ab22fd081425\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\dd437bd04d76825d41b6ab22fd081425\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\864f40231bc07e9b08b4fcb27f8f89e1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\864f40231bc07e9b08b4fcb27f8f89e1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0344185cebc2e0b71a666965d6997ddf\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0344185cebc2e0b71a666965d6997ddf\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e816b9b00e806a09559d3704eff9e582\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e816b9b00e806a09559d3704eff9e582\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.7] C:\Users\ELCOT\.gradle\caches\transforms-4\adbfb4fc6543d151269b38493b59ce0b\transformed\fragment-1.5.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.7] C:\Users\ELCOT\.gradle\caches\transforms-4\adbfb4fc6543d151269b38493b59ce0b\transformed\fragment-1.5.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\ELCOT\.gradle\caches\transforms-4\37a3a31b18e9c5bf85157d0b8c05e06f\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\ELCOT\.gradle\caches\transforms-4\37a3a31b18e9c5bf85157d0b8c05e06f\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\f1a43615c6033b59e7c2b5e309b4b2fc\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\f1a43615c6033b59e7c2b5e309b4b2fc\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3a284032a63a933d0389ebaf66415622\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3a284032a63a933d0389ebaf66415622\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\11cfe74a78c076239bde52f1e07d27aa\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\11cfe74a78c076239bde52f1e07d27aa\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\149ce8a17c51c47a1f2fac32d439f803\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\149ce8a17c51c47a1f2fac32d439f803\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\295106305d5f5459dc43a9dcabaa157a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\295106305d5f5459dc43a9dcabaa157a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e1d862030b8421e6c1ce171bce9ecf9a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\e1d862030b8421e6c1ce171bce9ecf9a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0e595f73e8fb97476dd0251103a66fdc\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\0e595f73e8fb97476dd0251103a66fdc\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\1fe7b294112c5a59df4c7bdf2389da5a\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\1fe7b294112c5a59df4c7bdf2389da5a\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\8dc1bacd2057d141c8fdbc12055aa3c0\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\8dc1bacd2057d141c8fdbc12055aa3c0\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8667f0a66de6e048df736a4b1b5a4d12\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\8667f0a66de6e048df736a4b1b5a4d12\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\8ca6cb930374cb05bbf72d95f890f336\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\8ca6cb930374cb05bbf72d95f890f336\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\ELCOT\.gradle\caches\transforms-4\593cdb3b65324227da3865fcd5751afc\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\ELCOT\.gradle\caches\transforms-4\593cdb3b65324227da3865fcd5751afc\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\panneer\githubemc1\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:8:5-79
+MERGED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\6736ea3ec0cdbf7c8c5ffd0ed8e873e6\transformed\firebase-auth-24.0.1\AndroidManifest.xml:70:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.controllers.identityauth.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:35:13-101
+activity#androidx.credentials.playservices.controllers.identitycredentials.IdentityCredentialApiHiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:42:9-49:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:47:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:45:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:46:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:44:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:48:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.6.0-beta01] C:\Users\ELCOT\.gradle\caches\transforms-4\655fbcb8eb8c803b175e385e68dbcffc\transformed\credentials-play-services-auth-1.6.0-beta01\AndroidManifest.xml:43:13-129
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ece903832d832333adc18ac66d33cb93\transformed\biometric-1.1.0\AndroidManifest.xml:24:5-72
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ece903832d832333adc18ac66d33cb93\transformed\biometric-1.1.0\AndroidManifest.xml:24:22-69
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ece903832d832333adc18ac66d33cb93\transformed\biometric-1.1.0\AndroidManifest.xml:27:5-74
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\ELCOT\.gradle\caches\transforms-4\ece903832d832333adc18ac66d33cb93\transformed\biometric-1.1.0\AndroidManifest.xml:27:22-71
+queries
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:10:5-39:15
+intent#action:name:android.intent.action.VIEW+data:mimeType:*/*+data:scheme:*
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:11:9-17:18
+intent#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+data:host:pay+data:mimeType:*/*+data:scheme:upi
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:18:9-27:18
+intent#action:name:android.intent.action.MAIN
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:28:9-30:18
+intent#action:name:android.intent.action.SEND+data:mimeType:*/*
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:31:9-35:18
+action#android.intent.action.SEND
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:32:13-65
+	android:name
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:32:21-62
+intent#action:name:rzp.device_token.share
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:36:9-38:18
+action#rzp.device_token.share
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:37:13-61
+	android:name
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:37:21-58
+activity#com.razorpay.CheckoutActivity
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:42:9-50:20
+	android:exported
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:45:13-37
+	android:configChanges
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:44:13-83
+	android:theme
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:46:13-49
+	android:name
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:43:13-57
+intent-filter#action:name:android.intent.action.MAIN
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:47:13-49:29
+provider#androidx.startup.InitializationProvider
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:52:9-63:20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\295106305d5f5459dc43a9dcabaa157a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\295106305d5f5459dc43a9dcabaa157a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:56:13-31
+	android:authorities
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:54:13-68
+	android:exported
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:55:13-37
+	android:name
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:53:13-67
+meta-data#com.razorpay.RazorpayInitializer
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:57:13-59:52
+	android:value
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:59:17-49
+	android:name
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:58:17-64
+meta-data#com.razorpay.CoreInitializer
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:60:13-62:52
+	android:value
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:62:17-49
+	android:name
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:61:17-60
+activity#com.razorpay.MagicXActivity
+ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:65:9-68:75
+	android:exported
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:67:13-37
+	android:theme
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:68:13-72
+	android:name
+		ADDED from [com.razorpay:standard-core:1.7.10] C:\Users\ELCOT\.gradle\caches\transforms-4\3dfb7220c37b079883fc2c46b508fa30\transformed\standard-core-1.7.10\AndroidManifest.xml:66:13-55
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:28:9-32
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:33:9-35:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:35:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:17.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\cb43ef05fd77fab13669d5778178c8da\transformed\play-services-maps-17.0.0\AndroidManifest.xml:34:13-50
+meta-data#com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar
+ADDED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:29:13-31:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:31:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:30:17-120
+meta-data#com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar
+ADDED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:32:13-34:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:34:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\d3551736b24a0aa1d13ae2af0dc2fe11\transformed\firebase-database-22.0.1\AndroidManifest.xml:33:17-109
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\ELCOT\.gradle\caches\transforms-4\1078dcf23e9d73e947ed8668d6708e1c\transformed\play-services-auth-21.1.1\AndroidManifest.xml:34:13-89
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:25:22-65
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:30:13-85
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:35:9-38:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:36:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:39:9-43:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:42:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:43:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\2a33aa27042674db78b1897f7e970d04\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:40:13-87
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\5101ce86fa1f970110d55cea94df2db1\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\864f40231bc07e9b08b4fcb27f8f89e1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\864f40231bc07e9b08b4fcb27f8f89e1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:25:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:26:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:27:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:27:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:26:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:27:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:28:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\722e6673c17f336806344bf685f123df\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:28:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:27:22-79
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\ELCOT\.gradle\caches\transforms-4\b23ebb3f125cef71b111ad09982f6fbd\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:34:17-139
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ELCOT\.gradle\caches\transforms-4\416d87d6949d806ba46d3ee39971da52\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:19.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\5caf85dad0c8cb893211116416fd8843\transformed\firebase-installations-19.0.1\AndroidManifest.xml:19:17-127
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\ELCOT\.gradle\caches\transforms-4\dcc7dd65fb1f34558df2333714da2aa1\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ELCOT\.gradle\caches\transforms-4\233b97e0ed01678d705cd0e3c8fd9985\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:24:13-50
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ELCOT\.gradle\caches\transforms-4\27ef77bd6a0b5ee7cd36e325d38cb25c\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\61289730cd065f5d3719711e039028d6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.example.trust_track.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.trust_track.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\ELCOT\.gradle\caches\transforms-4\75af5098c8f112d26f8f57f32db6c18e\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ELCOT\.gradle\caches\transforms-4\a136466826c5d48be292a887b0e647fe\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\ELCOT\.gradle\caches\transforms-4\3ed1cbdebb616f32b751e7c65e413346\transformed\play-services-basement-18.5.0\AndroidManifest.xml:22:13-58
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ELCOT\.gradle\caches\transforms-4\c65f69e65bd4f1b7794daa8cbaf75fda\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+uses-permission#android.permission.READ_BASIC_PHONE_STATE
+ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:10:5-81
+	android:name
+		ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:10:22-78
+activity#com.razorpay.DeeplinkActivity
+ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:13:9-27:20
+	android:exported
+		ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:15:13-36
+	android:theme
+		ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:16:13-49
+	android:name
+		ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:14:13-57
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:${applicationId}+data:scheme:razorpay
+ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:17:13-26:29
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:com.example.trust_track+data:scheme:razorpay
+ADDED from [com.razorpay:core:1.0.10] C:\Users\ELCOT\.gradle\caches\transforms-4\39f76a51a0a1941a245faf44728d739c\transformed\core-1.0.10\AndroidManifest.xml:17:13-26:29
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\ELCOT\.gradle\caches\transforms-4\2269cebd0b024422f5d98fd980fbc663\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93

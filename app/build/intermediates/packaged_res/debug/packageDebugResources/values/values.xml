@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="green">#2E7D5B</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Trust Track</string>
+    <string name="gcm_defaultSenderId" translatable="false">734673664501</string>
+    <string name="google_api_key" translatable="false">AIzaSyB9tAEvMSbt97O2ZO6LnQiJ0qdZK-E2l8A</string>
+    <string name="google_app_id" translatable="false">1:734673664501:android:ca5d230d99872366bd08bc</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB9tAEvMSbt97O2ZO6LnQiJ0qdZK-E2l8A</string>
+    <string name="google_storage_bucket" translatable="false">sample-project-cd228.firebasestorage.app</string>
+    <string name="project_id" translatable="false">sample-project-cd228</string>
+    <style name="Base.Theme.Sample" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.Sample" parent="Base.Theme.Sample"/>
+</resources>

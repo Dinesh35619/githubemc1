@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-mergeDebugResources-50:\\layout\\activity_login_screen.xml",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_login_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-mergeDebugResources-50:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.trust_track.app-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "com.example.trust_track.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-mergeDebugResources-50:\\layout\\activity_register_screen.xml",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_register_screen.xml"
+    }
+]
