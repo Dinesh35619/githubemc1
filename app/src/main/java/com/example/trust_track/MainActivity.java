@@ -1,7 +1,11 @@
 package com.example.trust_track;
 
 import android.app.AlertDialog;
+import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
@@ -9,21 +13,28 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.Toolbar;
 
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.*;
 import com.razorpay.Checkout;
+import com.razorpay.PaymentData;
 import com.razorpay.PaymentResultListener;
+import com.razorpay.PaymentResultWithDataListener;
 
 import org.json.JSONObject;
 
-public class MainActivity extends AppCompatActivity implements PaymentResultListener {
+public class MainActivity extends AppCompatActivity implements PaymentResultWithDataListener {
 
     EditText amount;
     Button payBtn;
     TextView textUserName;
 
     Preferences preferences;
-    String userId, userName, userEmail = "", userPhone = "";
+
+    String userId, userName = "User", userEmail = "", userPhone = "";
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -38,33 +49,43 @@ public class MainActivity extends AppCompatActivity implements PaymentResultList
 
         preferences = new Preferences(this);
 
-        userId = preferences.getUserId();
+        Toolbar toolbar = findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+        getSupportActionBar().setTitle("Home");
+        toolbar.setTitleTextColor(getResources().getColor(android.R.color.white));
 
-        if (userId == null) {
-            Toast.makeText(this, "User not found", Toast.LENGTH_SHORT).show();
-            payBtn.setEnabled(false);
+        // ✅ Always get from FirebaseAuth (BEST PRACTICE)
+        FirebaseUser firebaseUser = FirebaseAuth.getInstance().getCurrentUser();
+
+        if (firebaseUser != null) {
+            userId = firebaseUser.getUid();
+
+        } else {
             return;
         }
 
-        payBtn.setEnabled(false); // 🔒 disable until data loads
-
+        // ✅ Firebase reference
         DatabaseReference database = FirebaseDatabase
                 .getInstance()
                 .getReference("Users");
 
-        // ✅ Fetch user data safely
+        // ✅ Fetch user data
         database.child(userId).addListenerForSingleValueEvent(new ValueEventListener() {
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {
 
                 if (snapshot.exists()) {
+
                     userName = snapshot.child("name").getValue(String.class);
                     userEmail = snapshot.child("email").getValue(String.class);
                     userPhone = snapshot.child("phone").getValue(String.class);
 
-                    textUserName.setText("Welcome " + userName);
+                    // Null safety
+                    if (userName == null) userName = "User";
+                    if (userEmail == null) userEmail = "";
+                    if (userPhone == null) userPhone = "";
 
-                    payBtn.setEnabled(true);
+                    textUserName.setText("Welcome " + userName);
 
                 } else {
                     Toast.makeText(MainActivity.this, "User data not found", Toast.LENGTH_SHORT).show();
@@ -73,37 +94,40 @@ public class MainActivity extends AppCompatActivity implements PaymentResultList
 
             @Override
             public void onCancelled(DatabaseError error) {
-                Toast.makeText(MainActivity.this, "DB Error", Toast.LENGTH_SHORT).show();
+                Toast.makeText(MainActivity.this, "DB Error: " + error.getMessage(), Toast.LENGTH_SHORT).show();
             }
         });
+        payBtn.setOnClickListener(view -> payAmount());
 
-        payBtn.setOnClickListener(v -> {
+    }
 
-            String amtText = amount.getText().toString().trim();
+    private void payAmount() {
+        String amtText = amount.getText().toString().trim();
 
-            if (amtText.isEmpty()) {
-                Toast.makeText(this, "Enter amount", Toast.LENGTH_SHORT).show();
-                return;
-            }
+        if (amtText.isEmpty()) {
+            Toast.makeText(this, "Enter amount", Toast.LENGTH_SHORT).show();
+            return;
+        }
 
-            if (userName == null) {
-                Toast.makeText(this, "User not loaded yet", Toast.LENGTH_SHORT).show();
-                return;
-            }
-            int amt = Integer.parseInt(amtText);
+        if (userName == null || userName.equals("User")) {
+            Toast.makeText(this, "User not loaded yet", Toast.LENGTH_SHORT).show();
+            return;
+        }
 
-            if (amt >= 10000) {
-                showConfirmDialog();
-            }else {
-                startPayment();
-            }
-        });
+        int amt = Integer.parseInt(amtText);
+
+        if (amt >= 10000) {
+            showConfirmDialog();
+        } else {
+            startPayment();
+        }
+
     }
 
     private void startPayment() {
 
         Checkout checkout = new Checkout();
-        checkout.setKeyID("rzp_test_SErGFGrnmnjM2e");
+        checkout.setKeyID("rzp_test_STZtYo9AIWYt3S");
 
         try {
             JSONObject options = new JSONObject();
@@ -127,15 +151,6 @@ public class MainActivity extends AppCompatActivity implements PaymentResultList
         }
     }
 
-    @Override
-    public void onPaymentSuccess(String razorpayPaymentID) {
-        Toast.makeText(this, "✅ Payment Success: " , Toast.LENGTH_LONG).show();
-    }
-
-    @Override
-    public void onPaymentError(int code, String response) {
-        Toast.makeText(this, "❌ Payment Failed: " + response, Toast.LENGTH_LONG).show();
-    }
 
     private void showConfirmDialog() {
 
@@ -150,9 +165,44 @@ public class MainActivity extends AppCompatActivity implements PaymentResultList
         );
 
         builder.setPositiveButton("Yes", (dialog, which) -> startPayment());
-
         builder.setNegativeButton("No", (dialog, which) -> dialog.dismiss());
 
         builder.show();
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+
+        if (item.getItemId() == R.id.action_logout) {
+
+            FirebaseAuth.getInstance().signOut();
+
+            Intent intent = new Intent(this, LoginScreen.class);
+            intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+            startActivity(intent);
+
+            Toast.makeText(this, "Logged out successfully", Toast.LENGTH_SHORT).show();
+
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.menu_main, menu);
+        return true;
+    }
+
+    @Override
+    public void onPaymentSuccess(String s, PaymentData paymentData) {
+        System.out.println("Payment Id : " + paymentData.getPaymentId());
+        System.out.println("Order Id : " + paymentData.getOrderId());
+    }
+
+    @Override
+    public void onPaymentError(int i, String s, PaymentData paymentData) {
+
     }
 }

@@ -130,15 +130,14 @@ public class RegisterScreen extends AppCompatActivity {
 
                                     if(task1.isSuccessful()){
 
-                                        Toast.makeText(this, "User Saved in DB", Toast.LENGTH_SHORT).show();
-
                                         // optional: save locally
                                         if(preferences.getUserId() !=null){
                                             preferences.saveUser(userId, userName);
                                         }
-
-                                        startActivity(new Intent(RegisterScreen.this, LoginScreen.class));
-
+                                        Intent intent = new Intent(RegisterScreen.this, LoginScreen.class);
+                                        intent.putExtra("User","Register");
+                                        startActivity(intent);
+                                        finish();
                                     }else{
                                         Toast.makeText(this, "DB Error", Toast.LENGTH_SHORT).show();
                                     }

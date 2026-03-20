@@ -1,11 +1,75 @@
 [
     {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\drawable\\ic_launcher_background.xml"
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-hdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-hdpi/ic_launcher_monochrome.webp"
     },
     {
         "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\xml_backup_rules.xml.flat",
         "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-mdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-mdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxhdpi\\ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\drawable_bg_circle_yellow.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\drawable\\bg_circle_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\drawable_bg_green_button.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\drawable\\bg_green_button.xml"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xhdpi_ic_launcher_background.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xhdpi\\ic_launcher_background.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxxhdpi_ic_launcher_background.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxxhdpi\\ic_launcher_background.webp"
     },
     {
         "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\xml_data_extraction_rules.xml.flat",
@@ -16,52 +80,80 @@
         "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_login_screen.xml"
     },
     {
-        "merged": "com.example.trust_track.app-debug-51:/layout_activity_main.xml.flat",
-        "source": "com.example.trust_track.app-main-53:/layout/activity_main.xml"
-    },
-    {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_main.xml"
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xhdpi/ic_launcher_round.webp"
     },
     {
         "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
-    },
-    {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxhdpi\\ic_launcher_round.webp"
-    },
-    {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-hdpi\\ic_launcher_round.webp"
-    },
-    {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\drawable_bg_circle_yellow.xml.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\drawable\\bg_circle_yellow.xml"
-    },
-    {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxxhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-hdpi_ic_launcher_background.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-hdpi\\ic_launcher_background.webp"
     },
     {
         "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-mdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-mdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\layout_activity_register_screen.xml.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_register_screen.xml"
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-hdpi\\ic_launcher_foreground.webp"
     },
     {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\drawable_bg_green_button.xml.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\drawable\\bg_green_button.xml"
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxxhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxxhdpi\\ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xhdpi\\ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxxhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxxhdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-mdpi_ic_launcher_monochrome.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-mdpi\\ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-mdpi_ic_launcher_background.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-mdpi\\ic_launcher_background.webp"
     },
     {
         "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-hdpi_ic_launcher.webp.flat",
@@ -72,19 +164,67 @@
         "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxhdpi\\ic_launcher.webp"
     },
     {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-hdpi_ic_launcher_monochrome.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-hdpi\\ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xhdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\layout_activity_register_screen.xml.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\layout\\activity_register_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.trust_track.app-debug-51:/mipmap-xxhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.example.trust_track.app-main-53:/mipmap-xxhdpi/ic_launcher_monochrome.webp"
+    },
+    {
         "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\drawable_ic_launcher_foreground.xml.flat",
         "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\drawable\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-anydpi-v26\\ic_launcher.xml"
-    },
-    {
-        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xhdpi\\ic_launcher.webp"
-    },
-    {
         "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-mdpi_ic_launcher.webp.flat",
         "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-debug-51:\\mipmap-xxhdpi_ic_launcher_background.webp.flat",
+        "source": "C:\\Users\\ELCOT\\.gradle\\daemon\\8.7\\com.example.trust_track.app-main-53:\\mipmap-xxhdpi\\ic_launcher_background.webp"
     }
 ]

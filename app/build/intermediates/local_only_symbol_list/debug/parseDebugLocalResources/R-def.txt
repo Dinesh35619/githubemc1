@@ -7,6 +7,7 @@ drawable bg_circle_yellow
 drawable bg_green_button
 drawable ic_launcher_background
 drawable ic_launcher_foreground
+id action_logout
 id amount
 id btLogin
 id btRegister
@@ -27,12 +28,17 @@ id textPassword
 id textPay
 id textPhone
 id textUserName
+id toolbar
 id topCard
 id txtSignUp
 layout activity_login_screen
 layout activity_main
 layout activity_register_screen
+menu menu_main
 mipmap ic_launcher
+mipmap ic_launcher_background
+mipmap ic_launcher_foreground
+mipmap ic_launcher_monochrome
 mipmap ic_launcher_round
 string app_name
 string gcm_defaultSenderId

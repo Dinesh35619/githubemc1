@@ -22,7 +22,18 @@ public class LoginScreen extends AppCompatActivity {
     EditText email, password;
     FirebaseAuth mAuth;
 
-    @SuppressLint("MissingInflatedId")
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Intent intent = getIntent();
+
+        String value = intent.getStringExtra("User");
+        if (mAuth.getCurrentUser() != null && value == null) {
+            startActivity(new Intent(LoginScreen.this, MainActivity.class));
+            finish();
+        }
+    }
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -86,11 +97,6 @@ public class LoginScreen extends AppCompatActivity {
 
                         Toast.makeText(LoginScreen.this, "Login Successful", Toast.LENGTH_SHORT).show();
                         assert mAuth.getCurrentUser() != null;
-                        String userId = mAuth.getCurrentUser().getUid();
-                        System.out.println("UserID " + userId);
-
-                        Toast.makeText(this, "User ID: " + userId, Toast.LENGTH_LONG).show();
-
                         startActivity(new Intent(LoginScreen.this, MainActivity.class));
                         finish();
 

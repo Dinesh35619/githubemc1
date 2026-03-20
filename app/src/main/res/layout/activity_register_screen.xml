@@ -71,12 +71,14 @@
                 <EditText
                     android:id="@+id/textName"
                     android:hint="Name"
+                    android:textColor="@color/black"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"/>
 
                 <EditText
                     android:id="@+id/textEmail"
                     android:hint="Email"
+                    android:textColor="@color/black"
                     android:inputType="textEmailAddress"
                     android:layout_marginTop="14dp"
                     android:layout_width="match_parent"
@@ -85,7 +87,9 @@
                 <EditText
                     android:id="@+id/textPhone"
                     android:hint="Phone"
+                    android:textColor="@color/black"
                     android:inputType="phone"
+                    android:maxLines="10"
                     android:layout_marginTop="14dp"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"/>
@@ -94,6 +98,7 @@
                 <EditText
                     android:id="@+id/textPassword"
                     android:hint="Password"
+                    android:textColor="@color/black"
                     android:inputType="textPassword"
                     android:layout_marginTop="14dp"
                     android:layout_width="match_parent"
@@ -103,6 +108,7 @@
                     android:id="@+id/textConfirmPassword"
                     android:hint="Confirm Password"
                     android:inputType="textPassword"
+                    android:textColor="@color/black"
                     android:layout_marginTop="14dp"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"/>

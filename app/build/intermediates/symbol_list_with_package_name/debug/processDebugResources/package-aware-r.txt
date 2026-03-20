@@ -3239,6 +3239,7 @@ id action_container
 id action_context_bar
 id action_divider
 id action_image
+id action_logout
 id action_menu_divider
 id action_menu_presenter
 id action_mode_bar
@@ -3712,6 +3713,7 @@ id title
 id titleDividerNoCustom
 id title_template
 id toggle
+id toolbar
 id top
 id topCard
 id topPanel
@@ -3956,7 +3958,11 @@ layout select_dialog_singlechoice_material
 layout single_item
 layout support_simple_spinner_dropdown_item
 layout wallet_test_layout
+menu menu_main
 mipmap ic_launcher
+mipmap ic_launcher_background
+mipmap ic_launcher_foreground
+mipmap ic_launcher_monochrome
 mipmap ic_launcher_round
 plurals mtrl_badge_content_description
 raw firebase_common_keep

@@ -3238,6 +3238,7 @@ int id action_container 0x7f09003a
 int id action_context_bar 0x7f09003b
 int id action_divider 0x7f09003c
 int id action_image 0x7f09003d
+int id action_logout 0x7f09023f
 int id action_menu_divider 0x7f09003e
 int id action_menu_presenter 0x7f09003f
 int id action_mode_bar 0x7f090040
@@ -3711,6 +3712,7 @@ int id title 0x7f090210
 int id titleDividerNoCustom 0x7f090211
 int id title_template 0x7f090212
 int id toggle 0x7f090213
+int id toolbar 0x7f09023e
 int id top 0x7f090214
 int id topCard 0x7f090215
 int id topPanel 0x7f090216
@@ -3955,7 +3957,11 @@ int layout select_dialog_singlechoice_material 0x7f0c0072
 int layout single_item 0x7f0c0073
 int layout support_simple_spinner_dropdown_item 0x7f0c0074
 int layout wallet_test_layout 0x7f0c0075
+int menu menu_main 0x7f150000
 int mipmap ic_launcher 0x7f0e0000
+int mipmap ic_launcher_background 0x7f0e0002
+int mipmap ic_launcher_foreground 0x7f0e0004
+int mipmap ic_launcher_monochrome 0x7f0e0003
 int mipmap ic_launcher_round 0x7f0e0001
 int plurals mtrl_badge_content_description 0x7f0f0000
 int raw firebase_common_keep 0x7f100000

@@ -6,11 +6,12 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.widget.Toolbar;
 import androidx.cardview.widget.CardView;
-import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.trust_track.R;
@@ -20,7 +21,7 @@ import java.lang.String;
 
 public final class ActivityMainBinding implements ViewBinding {
   @NonNull
-  private final ConstraintLayout rootView;
+  private final LinearLayout rootView;
 
   @NonNull
   public final EditText amount;
@@ -37,20 +38,24 @@ public final class ActivityMainBinding implements ViewBinding {
   @NonNull
   public final TextView textUserName;
 
-  private ActivityMainBinding(@NonNull ConstraintLayout rootView, @NonNull EditText amount,
+  @NonNull
+  public final Toolbar toolbar;
+
+  private ActivityMainBinding(@NonNull LinearLayout rootView, @NonNull EditText amount,
       @NonNull CardView cardPayment, @NonNull Button payBtn, @NonNull TextView textPay,
-      @NonNull TextView textUserName) {
+      @NonNull TextView textUserName, @NonNull Toolbar toolbar) {
     this.rootView = rootView;
     this.amount = amount;
     this.cardPayment = cardPayment;
     this.payBtn = payBtn;
     this.textPay = textPay;
     this.textUserName = textUserName;
+    this.toolbar = toolbar;
   }
 
   @Override
   @NonNull
-  public ConstraintLayout getRoot() {
+  public LinearLayout getRoot() {
     return rootView;
   }
 
@@ -105,8 +110,14 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((ConstraintLayout) rootView, amount, cardPayment, payBtn,
-          textPay, textUserName);
+      id = R.id.toolbar;
+      Toolbar toolbar = ViewBindings.findChildViewById(rootView, id);
+      if (toolbar == null) {
+        break missingId;
+      }
+
+      return new ActivityMainBinding((LinearLayout) rootView, amount, cardPayment, payBtn, textPay,
+          textUserName, toolbar);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
